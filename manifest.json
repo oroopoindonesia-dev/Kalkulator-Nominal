@@ -1,0 +1,21 @@
+{
+  "name": "Kalkulator Nominal",
+  "short_name": "KalkulatorNominal",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#2c3e50",
+  "theme_color": "#2c3e50",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "image_EtESNC.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "image_98o7PS.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
