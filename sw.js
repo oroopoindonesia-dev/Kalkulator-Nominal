@@ -5,8 +5,8 @@ const assets = [
   './style.css',
   './script.js',
   './manifest.json',
-  './image_EtESNC.png',
-  './image_98o7PS.png'
+  './icon-192.png_20261206_224644_0000.png',
+  './icon-512.png_20261206_224903_0000.png'
 ];
 
 self.addEventListener('install', e => {
