@@ -5,11 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kalkulator Nominal</title>
     <link rel="stylesheet" href="style.css">
+    
     <!-- Manifest untuk PWA -->
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#2c3e50">
-    <!-- Icon untuk iOS -->
-    <link rel="apple-touch-icon" href="icon-192.png">
+    
+    <!-- Favicon dan Apple Touch Icon -->
+    <link rel="icon" type="image/png" href="image_EtESNC.png">
+    <link class="apple-touch-icon" href="image_EtESNC.png">
 </head>
 <body>
 
@@ -49,7 +52,6 @@
 
     <script src="script.js"></script>
     <script>
-        // Registrasi Service Worker untuk PWA
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
                 navigator.serviceWorker.register('sw.js')
