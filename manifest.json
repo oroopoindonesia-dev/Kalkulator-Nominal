@@ -8,12 +8,12 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "image_EtESNC.png",
+      "src": "icon-192.png_20261206_224644_0000.png",
       "type": "image/png",
       "sizes": "192x192"
     },
     {
-      "src": "image_98o7PS.png",
+      "src": "icon-512.png_20261206_224903_0000.png",
       "type": "image/png",
       "sizes": "512x512"
     }
